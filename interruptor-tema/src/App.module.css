@@ -1,0 +1,33 @@
+.appWrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.topBar {
+  background-color: #ffffff;
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.topBar h1 {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 0;
+}
+
+.conteudoPrincipal {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rodape {
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #999;
+  background-color: #fafafa;
+}
